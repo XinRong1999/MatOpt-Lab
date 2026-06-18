@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MatOpt Lab</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="eyebrowLabel">Static browser workspace</p>
+          <h1 id="appTitleLabel">MatOpt Lab</h1>
+        </div>
+        <div class="topbar-meta">
+          <label class="language-picker">
+            <span id="topLanguageLabel">Language</span>
+            <select id="topLanguageSelect" data-language-select aria-label="Language">
+              <option value="en">English</option>
+              <option value="zh">中文</option>
+              <option value="ja">日本語</option>
+            </select>
+          </label>
+          <span id="currentProjectLabel" class="project-label">No project open</span>
+          <span id="saveStatus" class="save-status is-idle">Saved</span>
+        </div>
+      </header>
+
+      <div class="layout">
+        <nav class="sidebar" aria-label="Main sections"></nav>
+
+        <main class="content" id="main-content" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <div id="messageRegion" class="message-region" aria-live="polite"></div>
+    <script defer src="utils.js"></script>
+    <script defer src="indexedDbStorage.js"></script>
+    <script defer src="validation.js"></script>
+    <script defer src="projectFactory.js"></script>
+    <script defer src="importExport.js"></script>
+    <script defer src="autosave.js"></script>
+    <script defer src="columns.js"></script>
+    <script defer src="table.js"></script>
+    <script defer src="plots.js"></script>
+    <script defer src="matrixUtils.js"></script>
+    <script defer src="gpr.js"></script>
+    <script defer src="ml.js"></script>
+    <script defer src="prediction.js"></script>
+    <script defer src="recommendation.js"></script>
+    <script defer src="projectManager.js"></script>
+    <script defer src="app.js"></script>
+  </body>
+</html>
